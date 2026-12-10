@@ -1,4 +1,4 @@
-```
+
 # 🛡️ SysCore CLI v4.0
 ### Cross-Platform Sistem Optimizasyon ve Güvenlik Denetim Aracı
 
