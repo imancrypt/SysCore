@@ -55,7 +55,7 @@ Proje yalnızca Python standart kütüphanelerini ($$os$$ , $$sys$$ , $$shutil$$
 ## Hızlı Başlangıç
 
 # 1. Depoyu klonlayın
-git clone https://github.com/KULLANICI_ADINIZ/syscore-optimizer.git
+git clone https://github.com/imancrypt/SysCore
 # 2. Proje dizinine geçin
 cd syscore-optimizer
 # 3. Uygulamayı başlatın
