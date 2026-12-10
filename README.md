@@ -1,4 +1,4 @@
-# README.md
+# SYSCORE
 ## Genel Bakış
 SysCore, sunucu yöneticileri, geliştiriciler ve ileri düzey sistem kullanıcıları için tasarlanmış hafif ve denetlenebilir bir sistem optimizasyon aracıdır. Üçüncü taraf kütüphanelere veya harici ikili dosyalara ihtiyaç duymadan doğrudan Python standart kütüphaneleri üzerinden işletim sistemi çekirdeği ve dosya sistemi ile iletişim kurar.
 Klasik temizlik araçlarının aksine SysCore, "önce güvenlik" (Safety-First) prensibiyle çalışır: varsayılan olarak simülasyon ($$Dry-Run$$ ) modunda başlar, kritik sistem yollarını koruma altına alır ve gerçekleştirilen her işlemi kullanıcıya özel erişim izinleriyle denetim günlüğüne (Audit Log) kaydeder.
