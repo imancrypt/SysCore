@@ -190,4 +190,4 @@ Copyright © 2026 SysCore. Tüm hakları saklıdır.
 <div align="center">
   <sub>Made with ❤️ by SysCore Team | Secure by Design</sub>
 </div>
-```
+
